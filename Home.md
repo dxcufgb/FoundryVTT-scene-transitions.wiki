@@ -13,7 +13,7 @@ Cinematic transitions between scenes. When the view changes to another scene, th
 ## Start here
 
 1. [Installation](Installation): install from the manifest URL.
-2. [Transitions](Transitions): every transition, durations, title cards and sounds.
+2. [Transitions](Transitions): every transition, durations, title cards and sounds, and the texture credits.
 3. [The Transitions Manager](The-Transitions-Manager): bind transitions to scenes and pairs of scenes.
 4. [Activating a Scene](Activating-a-Scene): pick a transition when you activate a scene.
 
