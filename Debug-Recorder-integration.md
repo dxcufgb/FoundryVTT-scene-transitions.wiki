@@ -9,7 +9,7 @@ This integration is optional. If Dxcufgb's Debug Recorder is installed, Scene Tr
 - `role`: `isGM`, `responsibleGM`
 - `patches`: `canvasDraw`, `sceneActivate`
 - `transitions`: `total`, `custom`, `byGroup`
-- `integrations`: `stairways` (whether Stairways was detected), `hooksRegistered`, `localRunWaiting`, `badgeCount`, `stairwaysPlaced`
+- `integrations`: `stairways` (whether Stairways was detected), `hooksRegistered`, `preTeleportHooked`, `localRunWaiting`, `badgeCount`, `stairwaysPlaced`
 - `bindings`: the counts `scenesWithEnter`, `scenesWithAny`, `pair`, `stairway`, `stairwaySameScene`, `withTitle`, `withSound`, `unknownTransition`, `orphanPair`; and `byTransition` (transition id → count)
 - `canvas`: `ready`, `hasScene`, `viewingActiveScene`
 - `textures`: `total`, `loaded`, `failed`, `tinted`, `loading`
